@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    width: 100%;
+    min-height: 100%;
+    font-family: "Plus Jakarta Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+
+  body,
+  #root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: #faf7f0;
+    color: #1f1a16;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.font-joseon {
+  font-family: "Noto Serif KR", "Gowun Batang", Georgia, serif;
+}
+
+.font-batang {
+  font-family: "Gowun Batang", "Noto Serif KR", serif;
+}
+
+/* Custom slim range slider without visual clutter */
+input[type="range"].gyubang-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(245, 239, 230, 0.22);
+  height: 4px;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type="range"].gyubang-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #e5b869;
+  border: 2px solid #231d18;
+  cursor: pointer;
+}
+
+input[type="range"].gyubang-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #e5b869;
+  border: 2px solid #231d18;
+  cursor: pointer;
+}
